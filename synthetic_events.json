@@ -1,0 +1,5 @@
+[
+  {"case_id":"demo-001","event_id":"event-002","timestamp":"2027-01-01T10:05:00Z","severity":"high","description":"Simulated endpoint alert escalated by fixture"},
+  {"case_id":"demo-001","event_id":"event-001","timestamp":"2027-01-01T10:00:00Z","severity":"medium","description":"Simulated identity alert awaiting review"},
+  {"case_id":"demo-002","event_id":"event-003","timestamp":"2027-01-01T10:06:00Z","severity":"informational","description":"Simulated routine maintenance event"}
+]
